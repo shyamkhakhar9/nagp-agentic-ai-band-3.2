@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+task-1/.venv/
+task-1/.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Traces / local outputs (keep folder, ignore contents)
+task-1/traces/*
+!task-1/traces/.gitkeep
+
+# n8n local
+task-2/.n8n/
+*.log

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "G001",
+    "name": "Asha Verma",
+    "room": "305",
+    "check_in": "2026-11-28",
+    "check_out": "2026-12-03",
+    "status": "checked-in"
+  },
+  {
+    "id": "G002",
+    "name": "Rohan Mehta",
+    "room": "204",
+    "check_in": "2026-11-27",
+    "check_out": "2026-12-01",
+    "status": "checked-in"
+  },
+  {
+    "id": "G003",
+    "name": "Priya Nair",
+    "room": "110",
+    "check_in": "2026-11-20",
+    "check_out": "2026-11-25",
+    "status": "checked-out"
+  },
+  {
+    "id": "G004",
+    "name": "Imran Khan",
+    "room": "412",
+    "check_in": "2026-12-02",
+    "check_out": "2026-12-05",
+    "status": "booked"
+  },
+  {
+    "id": "G005",
+    "name": "Sara Lopez",
+    "room": "208",
+    "check_in": "2026-11-26",
+    "check_out": "2026-12-02",
+    "status": "checked-in"
+  }
+]

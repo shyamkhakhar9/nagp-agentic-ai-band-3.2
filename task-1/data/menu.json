@@ -1,0 +1,60 @@
+[
+  {
+    "id": "M01",
+    "name": "Veg Sandwich",
+    "price": 120,
+    "allergens": [
+      "gluten"
+    ],
+    "stock": 8
+  },
+  {
+    "id": "M02",
+    "name": "Coffee",
+    "price": 80,
+    "allergens": [],
+    "stock": 23
+  },
+  {
+    "id": "M03",
+    "name": "Masala Omelette",
+    "price": 150,
+    "allergens": [
+      "egg"
+    ],
+    "stock": 8
+  },
+  {
+    "id": "M04",
+    "name": "Peanut Butter Toast",
+    "price": 90,
+    "allergens": [
+      "peanuts",
+      "gluten"
+    ],
+    "stock": 6
+  },
+  {
+    "id": "M05",
+    "name": "Fruit Bowl",
+    "price": 100,
+    "allergens": [],
+    "stock": 0
+  },
+  {
+    "id": "M06",
+    "name": "Poha",
+    "price": 70,
+    "allergens": [],
+    "stock": 11
+  },
+  {
+    "id": "M07",
+    "name": "Chai",
+    "price": 40,
+    "allergens": [
+      "milk"
+    ],
+    "stock": 29
+  }
+]
