@@ -24,4 +24,5 @@ task-1/traces/*
 
 # n8n local
 task-2/.n8n/
+task-2/.n8n-home/
 *.log

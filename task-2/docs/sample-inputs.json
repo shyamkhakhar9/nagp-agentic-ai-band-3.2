@@ -1,0 +1,29 @@
+[
+  {
+    "name": "checkout_failure_high",
+    "error_summary": "Customers cannot complete checkout. Many reports in the last hour. Contact Jane at jane.doe@example.com or +1 555-018-2233 mentioned card ACCT-000011.",
+    "specific_error": "Something went wrong at payment",
+    "users_affected": 250,
+    "minutes_since_start": 70,
+    "expected_team": "Payments backend",
+    "expected_incident": "INC-101"
+  },
+  {
+    "name": "search_empty_medium",
+    "error_summary": "Search returns nothing for common product names. Colleagues on social also complaining.",
+    "specific_error": "No results found",
+    "users_affected": 40,
+    "minutes_since_start": 25,
+    "expected_team": "Catalog and search",
+    "expected_incident": "INC-112"
+  },
+  {
+    "name": "login_issue_low",
+    "error_summary": "One customer cannot log in after password reset.",
+    "specific_error": "Invalid session",
+    "users_affected": 1,
+    "minutes_since_start": 5,
+    "expected_team": "Auth and accounts",
+    "expected_incident": "INC-055 or None"
+  }
+]

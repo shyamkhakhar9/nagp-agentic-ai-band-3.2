@@ -1,0 +1,7 @@
+incident_id,symptoms_reported,resolving_team,root_cause,resolution
+INC-101,"Checkout failing at the payment step; customers see Something went wrong",Payments backend,Payment configuration deployed with a wrong setting,Rolled back the latest payment release
+INC-087,"Customers charged twice for one order",Payments backend,Duplicate payment requests after a timeout,Fixed the duplicate request handling and refunded affected customers
+INC-112,"Search returns no results for common product names",Catalog and search,Search index rebuild failed after catalog deploy,Rebuilt the search index and verified top queries
+INC-094,"Wrong product images and prices on listing pages",Catalog and search,CDN cache served stale catalog payload,Purged CDN cache and pinned catalog version
+INC-076,"Orders stuck in processing with no tracking number",Order fulfillment,Warehouse sync job stalled overnight,Restarted sync workers and backfilled tracking IDs
+INC-055,"Users cannot log in; password reset emails not arriving",Auth and accounts,Email provider API key expired,Rotated email credentials and cleared stuck reset queue
